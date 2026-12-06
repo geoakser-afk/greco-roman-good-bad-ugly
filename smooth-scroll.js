@@ -16,7 +16,7 @@
   var finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (reduce || !finePointer) return;
 
-  var EASE = 0.085;        // share of the remaining distance covered per frame; lower = longer glide
+  var EASE = 0.05;         // share of the remaining distance covered per frame; lower = longer glide (0.085 felt stiff to George, 2026-12-05)
   var NOTCH_PX = 110;      // one wheel notch (deltaMode line) in pixels
   var MAX_STEP = 1400;     // cap per event so a fast spin cannot launch the page
   var target = scrollY, current = scrollY, running = false, settleFrames = 0;
