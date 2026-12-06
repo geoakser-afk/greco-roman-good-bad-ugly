@@ -1,3 +1,538 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Good, the Bad, and the Ugly of Greco-Roman Civilization</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0a09;color:#f1ebe0;font-family:Georgia,serif;text-align:center;padding:24px}h1{font-size:clamp(28px,6vw,64px);margin:0 0 12px}p{color:#b9ae9a;font-size:18px}b{color:#d6b35a}</style></head>
-<body><div><h1>The Good, the Bad,<br>and the Ugly</h1><p>of Greco-Roman Civilization</p><p>If you can read this on a school Chromebook, the site will work here.<br>Test page <b>1</b>. The real site is coming.</p></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Good, the Bad, and the Ugly of Greco Roman Civilization</title>
+<meta name="description" content="A scroll through Athens and Rome: what they got right, what they got wrong, and what was just ugly.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230d0c0b'/><rect x='7' y='9' width='18' height='3' fill='%23c9a24a'/><rect x='9' y='13' width='3' height='10' fill='%23efe8da'/><rect x='14.5' y='13' width='3' height='10' fill='%23efe8da'/><rect x='20' y='13' width='3' height='10' fill='%23efe8da'/></svg>">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="template.css">
+</head>
+<body>
+
+<span data-sc-progress></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<nav aria-label="Sections">
+  <ol class="railnav" id="railnav"></ol>
+</nav>
+
+<main id="top">
+
+<!-- ======================================================= 0 · HERO (kinetic) -->
+<div class="chapter" id="start" data-label="Start">
+  <section class="hero" data-sc-act="pin" data-sc-span="2.2" data-sc-drift="#0d0c0b">
+    <div data-sc-stage class="hero__stage">
+      <div class="hero__bg slot ph" data-sc-parallax="-1.4"><span>PHOTO: The Parthenon at dusk, full background (Wikimedia)</span></div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <p class="tag-template">Flow template · dashed boxes get real content later</p>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow ph">World History project by Lucas</p>
+          <h1 class="hero__title" id="heroTitle">The Good, the Bad, and the Ugly of Greco Roman Civilization</h1>
+          <p class="hero__thesis ph" data-sc-cue="0.12 1 0.22 0" data-sc-kinetic="lines">The thesis goes here in one or two sentences: Greece and Rome gave us the ideas we still use, and almost all of it depended on who got left out.</p>
+        </div>
+        <ul class="gbu" aria-label="Good, Bad, Ugly">
+          <li class="gbu__w gbu__w--good" data-lock="0.22">Good</li>
+          <li class="gbu__w gbu__w--bad" data-lock="0.42">Bad</li>
+          <li class="gbu__w gbu__w--ugly" data-lock="0.62">Ugly</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =============================================== 1 · INSTITUTIONS (pin) -->
+<div class="chapter" id="institutions" data-label="Institutions">
+  <section class="inst" id="instAct" data-sc-act="pin" data-sc-span="4.6" data-sc-drift="#16130c">
+    <div data-sc-stage class="inst__stage">
+
+      <div class="inst__phase inst__phase--split" data-sc-cue="0 0.47 0 0.08">
+        <h2 class="d2">Athens vs Rome: who actually got a say?</h2>
+        <div class="split">
+          <div class="split__col split__col--athens">
+            <h3>Athens</h3>
+            <ul>
+              <li class="ph" data-beat="0.04"><b>The Assembly.</b> One or two lines about every citizen voting in person go here.</li>
+              <li class="ph" data-beat="0.14"><b>Picked by lottery.</b> One or two lines about jobs given out by drawing names go here.</li>
+              <li class="ph" data-beat="0.24"><b>Ostracism.</b> One or two lines about voting someone out of the city go here.</li>
+            </ul>
+          </div>
+          <div class="split__div" aria-hidden="true"></div>
+          <div class="split__col split__col--rome">
+            <h3>Rome</h3>
+            <ul>
+              <li class="ph" data-beat="0.09"><b>The Senate.</b> One or two lines about rich families running things go here.</li>
+              <li class="ph" data-beat="0.19"><b>Two consuls.</b> One or two lines about splitting power so no one became king go here.</li>
+              <li class="ph" data-beat="0.29"><b>Tribunes.</b> One or two lines about the regular people finally getting a voice go here.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="inst__phase inst__phase--pie" data-sc-cue="0.45 1 0.08 0">
+        <div class="pie-grid">
+          <div class="pie-wrap">
+            <svg class="pie" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="pie__ghost" cx="50" cy="50" r="49.5"/>
+              <g transform="rotate(-90 50 50)">
+                <circle class="pie__seg pie__seg--cit" data-seg="cit" cx="50" cy="50" r="25"/>
+                <circle class="pie__seg pie__seg--wc" data-seg="wc" cx="50" cy="50" r="25"/>
+                <circle class="pie__seg pie__seg--met" data-seg="met" cx="50" cy="50" r="25"/>
+                <circle class="pie__seg pie__seg--ens" data-seg="ens" cx="50" cy="50" r="25"/>
+              </g>
+            </svg>
+            <p class="pie__num" aria-live="off"><span id="pieNum">100</span>%</p>
+          </div>
+          <div class="pie-copy">
+            <h2 class="d2">So who could actually vote in Athens?</h2>
+            <ol class="legend">
+              <li data-leg="ens"><i style="background:var(--ugly-deep)"></i><b>Enslaved people</b><span>about 1 in 3</span></li>
+              <li data-leg="met"><i style="background:var(--bad-deep)"></i><b>Metics (foreigners living there)</b><span>about 1 in 8</span></li>
+              <li data-leg="wc"><i style="background:#7c6a45"></i><b>Citizen women and children</b><span>about 2 in 5</span></li>
+              <li data-leg="cit"><i style="background:var(--good-deep)"></i><b>Adult male citizens</b><span>what is left</span></li>
+            </ol>
+            <p class="body ph">Rough estimate for Athens around 430 BCE. Swap in the real numbers from the sources, plus one sentence on what this means.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sec sec--tight quiz" data-sc-act="flow" data-sc-drift="#121820">
+    <div class="wrap quiz__grid">
+      <div class="quiz__head" data-sc-in data-sc-stagger="70">
+        <h2 class="d2">Could you vote in Athens?</h2>
+        <p class="lede">Answer four questions. The page tells you if you would have made the cut, and which rule kept you out.</p>
+      </div>
+      <div class="quiz__qs" id="quiz">
+        <fieldset class="q">
+          <legend>1. Are you a man or a woman?</legend>
+          <div class="q__opts">
+            <label class="chip"><input type="radio" name="q1" value="ok"><span>Man</span></label>
+            <label class="chip"><input type="radio" name="q1" value="no"><span>Woman</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>2. Were you born in Athens?</legend>
+          <div class="q__opts">
+            <label class="chip"><input type="radio" name="q2" value="ok"><span>Yes, in Athens</span></label>
+            <label class="chip"><input type="radio" name="q2" value="no"><span>No, somewhere else</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>3. Are you free or enslaved?</legend>
+          <div class="q__opts">
+            <label class="chip"><input type="radio" name="q3" value="ok"><span>Free</span></label>
+            <label class="chip"><input type="radio" name="q3" value="no"><span>Enslaved</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>4. Are both of your parents Athenian?</legend>
+          <div class="q__opts">
+            <label class="chip"><input type="radio" name="q4" value="ok"><span>Yes, both</span></label>
+            <label class="chip"><input type="radio" name="q4" value="no"><span>Only one, or neither</span></label>
+          </div>
+        </fieldset>
+        <div class="verdict ph" id="verdict" aria-live="polite" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote" data-vote="1">
+    <div class="wrap vote__in">
+      <p class="vote__q" id="vq1">Your call on Institutions<small>Was Athens and Rome's way of running things good, bad, or ugly?</small></p>
+      <div class="vote__btns" role="group" aria-labelledby="vq1"></div>
+      <p class="vote__tally" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+
+<!-- =============================================== 2 · PHILOSOPHY (pan) -->
+<div class="chapter" id="philosophy" data-label="Philosophy">
+  <section class="phil rail-act" data-sc-act="pan" data-sc-span="4.2" data-sc-drift="#121820">
+    <div data-sc-stage class="phil__stage">
+      <div class="rail" data-sc-pan="0.04" style="--n:6">
+        <div class="rail__lead" style="--i:0">
+          <p class="eyebrow">Philosophy</p>
+          <h2 class="d2">Plato watched democracy kill his teacher. He had four big fears.</h2>
+          <p class="body ph">Two or three sentences about Plato, Socrates, and the trial in 399 BCE go here.</p>
+          <p class="hint">Hover or tap a card to flip it.</p>
+        </div>
+        <button type="button" class="flip" aria-pressed="false" style="--i:1">
+          <span class="flip__in">
+            <span class="flip__f"><span class="flip__n">Fear one</span><span class="flip__t">Voters who do not know anything</span><span class="flip__cue">Flip</span></span>
+            <span class="flip__b ph">Two or three sentences about why Plato thought a ship needs a trained captain, not a vote, go here.</span>
+          </span>
+        </button>
+        <button type="button" class="flip" aria-pressed="false" style="--i:2">
+          <span class="flip__in">
+            <span class="flip__f"><span class="flip__n">Fear two</span><span class="flip__t">Smooth talkers beat the truth</span><span class="flip__cue">Flip</span></span>
+            <span class="flip__b ph">Two or three sentences about speakers who win crowds without being right go here.</span>
+          </span>
+        </button>
+        <button type="button" class="flip" aria-pressed="false" style="--i:3">
+          <span class="flip__in">
+            <span class="flip__f"><span class="flip__n">Fear three</span><span class="flip__t">Too much freedom</span><span class="flip__cue">Flip</span></span>
+            <span class="flip__b ph">Two or three sentences about Plato thinking total freedom turns into chaos go here.</span>
+          </span>
+        </button>
+        <button type="button" class="flip" aria-pressed="false" style="--i:4">
+          <span class="flip__in">
+            <span class="flip__f"><span class="flip__n">Fear four</span><span class="flip__t">Chaos brings a tyrant</span><span class="flip__cue">Flip</span></span>
+            <span class="flip__b ph">Two or three sentences about how Plato said democracy slides into one strongman go here.</span>
+          </span>
+        </button>
+        <div class="rail__note" style="--i:5">
+          <p>His student Aristotle tried a calmer idea: sort every government into boxes.</p>
+          <p class="hint">Keep scrolling to build the table.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tight arist" data-sc-act="flow" data-sc-drift="#11161d">
+    <div class="wrap arist__grid">
+      <div class="arist__copy">
+        <h2 class="d2">Aristotle's six boxes</h2>
+        <p class="body ph">Two or three sentences on Aristotle's idea go here: count who rules, then ask who they rule for.</p>
+        <div class="dial">
+          <label for="dial">How many people rule?</label>
+          <input type="range" id="dial" min="1" max="3" step="1" value="3" aria-valuetext="Many">
+          <div class="dial__ticks">
+            <button type="button" data-n="1" aria-pressed="false">One</button>
+            <button type="button" data-n="2" aria-pressed="false">Few</button>
+            <button type="button" data-n="3" aria-pressed="true">Many</button>
+          </div>
+        </div>
+        <div class="toggle">
+          <span class="toggle__lab" id="servesLab">Who do they rule for?</span>
+          <div class="toggle__row" role="group" aria-labelledby="servesLab">
+            <button type="button" data-s="all" aria-pressed="true">Serves everyone</button>
+            <button type="button" data-s="self" aria-pressed="false">Serves the rulers</button>
+          </div>
+        </div>
+        <div class="arist__out ph" aria-live="polite">
+          <p class="arist__name" id="aristName">Polity</p>
+          <p class="arist__ex" id="aristEx">A plain English example goes here.</p>
+        </div>
+      </div>
+      <div class="ctable" data-sc-in data-sc-stagger="110" aria-label="Aristotle's six kinds of government">
+        <span></span>
+        <span class="ctable__h ctable__h--good">Serves everyone</span>
+        <span class="ctable__h ctable__h--bad">Serves the rulers</span>
+        <span class="ctable__r">One</span>
+        <button type="button" class="cell cell--good" data-cell="1-all">Monarchy</button>
+        <button type="button" class="cell cell--bad" data-cell="1-self">Tyranny</button>
+        <span class="ctable__r">Few</span>
+        <button type="button" class="cell cell--good" data-cell="2-all">Aristocracy</button>
+        <button type="button" class="cell cell--bad" data-cell="2-self">Oligarchy</button>
+        <span class="ctable__r">Many</span>
+        <button type="button" class="cell cell--good" data-cell="3-all">Polity</button>
+        <button type="button" class="cell cell--bad" data-cell="3-self">Democracy</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote" data-vote="2">
+    <div class="wrap vote__in">
+      <p class="vote__q" id="vq2">Your call on Philosophy<small>Plato and Aristotle: good thinking, bad thinking, or ugly?</small></p>
+      <div class="vote__btns" role="group" aria-labelledby="vq2"></div>
+      <p class="vote__tally" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+
+<!-- =============================================== 3 · LITERATURE (reveal) -->
+<div class="chapter" id="literature" data-label="Literature">
+  <section class="sec lit" id="litAct" data-sc-act="flow" data-sc-drift="#16130c">
+    <div class="wrap">
+      <div class="lit__head" data-sc-in data-sc-stagger="70">
+        <h2 class="d2">Two epics, two very different heroes</h2>
+        <p class="lede ph">One or two sentences comparing the Iliad and the Aeneid go here.</p>
+      </div>
+      <div class="parch" id="parch">
+        <div class="parch__rod parch__rod--top" aria-hidden="true"></div>
+        <div class="parch__sheet" data-sc-reveal="up" data-sc-reveal-at="0.1 0.42">
+          <div class="parch__cols">
+            <div class="parch__col">
+              <p class="parch__by">Homer · Greek</p>
+              <h3>The Iliad</h3>
+              <blockquote class="ph">A short quote from the Iliad goes here.</blockquote>
+              <p class="body ph">Two or three sentences about Achilles and his rage go here.</p>
+              <div class="pops">
+                <button type="button" class="popbtn" data-pop="popPriam">Priam</button>
+                <button type="button" class="popbtn" data-pop="popAchilles">Achilles</button>
+              </div>
+            </div>
+            <div class="parch__col">
+              <p class="parch__by">Virgil · Roman</p>
+              <h3>The Aeneid</h3>
+              <blockquote class="ph">A short quote from the Aeneid goes here.</blockquote>
+              <p class="body ph">Two or three sentences about Aeneas and doing your duty for Rome go here.</p>
+            </div>
+          </div>
+        </div>
+        <div class="parch__rod parch__rod--bot" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tight ending">
+    <div class="wrap ending__in">
+      <h2 class="d2">Aeneas has Turnus beaten. Turnus begs for his life.</h2>
+      <p class="body ph">One or two sentences setting up the very last scene of the Aeneid go here.</p>
+      <p class="vote__q">What would you do?</p>
+      <div class="ending__btns">
+        <button type="button" class="bigbtn" data-end="spare" aria-pressed="false">Spare him</button>
+        <button type="button" class="bigbtn bigbtn--kill" data-end="kill" aria-pressed="false">Kill him</button>
+      </div>
+      <div class="ending__out" id="endingOut" aria-live="polite" hidden>
+        <p class="ending__you" id="endingYou"></p>
+        <div class="ph"><h3>What Virgil wrote</h3><p class="body">The real ending and one short quote go here.</p></div>
+        <div class="ph"><h3>Why it matters</h3><p class="body">Two sentences on why ending a whole epic like this is a big deal go here.</p></div>
+        <button type="button" class="linkbtn" id="endingReset">Try the other choice</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote" data-vote="3">
+    <div class="wrap vote__in">
+      <p class="vote__q" id="vq3">Your call on Literature<small>Epic poems about war and duty: good, bad, or ugly?</small></p>
+      <div class="vote__btns" role="group" aria-labelledby="vq3"></div>
+      <p class="vote__tally" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <dialog class="pop" id="popPriam" aria-labelledby="popPriamT">
+    <div class="pop__in">
+      <h3 id="popPriamT">Priam</h3>
+      <p class="ph">Two or three sentences about the old king sneaking into the enemy camp to beg Achilles for his son's body go here.</p>
+      <button type="button" class="pop__close" data-close>Close</button>
+    </div>
+  </dialog>
+  <dialog class="pop" id="popAchilles" aria-labelledby="popAchillesT">
+    <div class="pop__in">
+      <h3 id="popAchillesT">Achilles</h3>
+      <p class="ph">Two or three sentences about Achilles crying with Priam and giving Hector back go here.</p>
+      <button type="button" class="pop__close" data-close>Close</button>
+    </div>
+  </dialog>
+</div>
+
+<!-- =============================================== 4 · ART (parallax) -->
+<div class="chapter" id="art" data-label="Art">
+  <section class="sec art" data-sc-act="flow" data-sc-drift="#13120f">
+    <div class="wrap">
+      <div class="art__head" data-sc-in data-sc-stagger="70">
+        <h2 class="d2">Statues that look alive, and statues that sell an emperor</h2>
+        <p class="lede ph">Two or three sentences about how Greek and Roman art changed go here.</p>
+      </div>
+      <ol class="statues">
+        <li class="statue statue--l" data-slide style="--dir:-1">
+          <div class="statue__frame" data-sc-parallax="-1.1"><div class="slot slot--tall ph">PHOTO: Kritios Boy (Wikimedia)</div></div>
+          <div class="statue__cap"><p class="statue__date">About 480 BCE</p><h3>Kritios Boy</h3><p class="body ph">One or two sentences go here.</p></div>
+        </li>
+        <li class="statue statue--r" data-slide style="--dir:1">
+          <div class="statue__frame" data-sc-parallax="-1.1"><div class="slot slot--tall ph">PHOTO: Doryphoros (Wikimedia)</div></div>
+          <div class="statue__cap"><p class="statue__date">About 440 BCE</p><h3>Doryphoros</h3><p class="body ph">One or two sentences go here.</p></div>
+        </li>
+        <li class="statue statue--l" data-slide style="--dir:-1">
+          <div class="statue__frame" data-sc-parallax="-1.1"><div class="slot slot--tall ph">PHOTO: Nike of Samothrace (Wikimedia)</div></div>
+          <div class="statue__cap"><p class="statue__date">About 190 BCE</p><h3>Nike of Samothrace</h3><p class="body ph">One or two sentences go here.</p></div>
+        </li>
+        <li class="statue statue--r" data-slide style="--dir:1">
+          <div class="statue__frame" data-sc-parallax="-1.1"><div class="slot slot--tall ph">PHOTO: Augustus of Prima Porta (Wikimedia)</div></div>
+          <div class="statue__cap"><p class="statue__date">Early 1st century CE</p><h3>Augustus of Prima Porta</h3><p class="body ph">One or two sentences go here.</p></div>
+        </li>
+        <li class="statue statue--l statue--aside" data-slide style="--dir:-1">
+          <div class="statue__frame" data-sc-parallax="-1.1"><div class="slot slot--wide ph">PHOTO: Tomb of Eurysaces the Baker (Wikimedia)</div></div>
+          <div class="statue__cap"><p class="statue__date">Not just for the rich</p><h3>A baker's tomb</h3><p class="body ph">One or two sentences about a freed slave who got rich and showed off his bakery on his tomb go here.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec hot">
+    <div class="wrap hot__grid">
+      <div class="hot__img">
+        <div class="slot slot--tall ph">PHOTO: Augustus of Prima Porta, close up (Wikimedia)</div>
+        <button type="button" class="hs" style="--x:52%;--y:40%" data-hs="0" aria-pressed="true" aria-label="Point 1: the breastplate">1</button>
+        <button type="button" class="hs" style="--x:30%;--y:78%" data-hs="1" aria-pressed="false" aria-label="Point 2: the little figure by his leg">2</button>
+        <button type="button" class="hs" style="--x:74%;--y:16%" data-hs="2" aria-pressed="false" aria-label="Point 3: the raised arm">3</button>
+      </div>
+      <div class="hot__copy">
+        <h2 class="d2">Read the statue like an ad</h2>
+        <p class="lede">Click the numbered points. Every detail was chosen to sell something.</p>
+        <div aria-live="polite">
+          <article class="note ph" data-note="0"><h3>The breastplate</h3><p>Two sentences on the scene of a defeated enemy handing back Roman flags go here.</p></article>
+          <article class="note ph" data-note="1" hidden><h3>The little figure by his leg</h3><p>Two sentences on Cupid riding a dolphin and the family claim to the goddess Venus go here.</p></article>
+          <article class="note ph" data-note="2" hidden><h3>The raised arm</h3><p>Two sentences on the speech pose and the bare feet that hint he is a god go here.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tight cmp">
+    <div class="wrap">
+      <div class="cmp__head" data-sc-in data-sc-stagger="70">
+        <h2 class="d2">Spot the difference: the weight shift</h2>
+        <p class="lede ph">One or two sentences on contrapposto, standing with your weight on one leg, go here.</p>
+      </div>
+      <div class="cmp__box ph" id="cmp" role="slider" tabindex="0" aria-label="Compare Kritios Boy and Doryphoros" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">
+        <div class="cmp__clip">
+          <div class="cmp__layer cmp__layer--after slot">PHOTO: Doryphoros (Wikimedia)</div>
+          <div class="cmp__layer cmp__layer--before slot">PHOTO: Kritios Boy (Wikimedia)</div>
+        </div>
+        <div class="cmp__handle" aria-hidden="true"><span></span></div>
+        <span class="cmp__lab cmp__lab--l" aria-hidden="true">Kritios Boy</span>
+        <span class="cmp__lab cmp__lab--r" aria-hidden="true">Doryphoros</span>
+      </div>
+      <p class="hint cmp__hint">Drag the bar, or click the box and use the arrow keys.</p>
+    </div>
+  </section>
+
+  <section class="vote" data-vote="4">
+    <div class="wrap vote__in">
+      <p class="vote__q" id="vq4">Your call on Art<small>Beautiful statues, and some of them propaganda: good, bad, or ugly?</small></p>
+      <div class="vote__btns" role="group" aria-labelledby="vq4"></div>
+      <p class="vote__tally" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+
+<!-- =============================================== 5 · ARCHITECTURE (pan + count) -->
+<div class="chapter" id="architecture" data-label="Architecture">
+  <section class="sec sec--tight arch" data-sc-act="flow" data-sc-drift="#16130c">
+    <div class="wrap arch__grid">
+      <div class="arch__copy">
+        <h2 class="d2">Build the arch</h2>
+        <p class="body ph">Two or three sentences on why the arch was Rome's best trick go here: the keystone locks every stone in place.</p>
+        <p class="hint">Drag the keystone into the gap at the top, or tap it.</p>
+        <div class="arch__btns">
+          <p class="arch__status" id="archStatus" aria-live="polite">The arch is open. The channel is dry.</p>
+          <button type="button" class="linkbtn" id="archReset" hidden>Take the keystone out</button>
+        </div>
+      </div>
+      <div class="scene" id="scene">
+        <svg viewBox="0 0 480 360" aria-hidden="true" id="archSvg"></svg>
+        <div class="water" id="water"></div>
+        <div class="tray"><span class="tray__lab">Keystone</span></div>
+        <button type="button" class="keystone" id="keystone" aria-label="Keystone. Press Enter to place it in the arch."></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="road rail-act" id="roadAct" data-sc-act="pan" data-sc-span="4" data-sc-drift="#1e0c0c">
+    <div data-sc-stage class="road__stage" id="roadStage">
+      <div class="rail road__rail" data-sc-pan="0.04" style="--n:5">
+        <div class="rail__lead road__lead" style="--i:0">
+          <p class="eyebrow">Architecture</p>
+          <h2 class="d2">Take a walk down a Roman road</h2>
+          <p class="body ph">One or two sentences about Roman engineering go here.</p>
+        </div>
+        <article class="stop stop--aq" style="--i:1">
+          <div class="slot ph">PHOTO: Pont du Gard aqueduct (Wikimedia)</div>
+          <h3>Aqueduct</h3>
+          <div class="stop__water" aria-hidden="true"><i></i></div>
+          <p class="stop__state" id="aqState">Dry. Build the arch above to fill it.</p>
+          <p class="ph">One or two sentences on fresh water for a whole city go here.</p>
+        </article>
+        <article class="stop stop--pan" style="--i:2">
+          <div class="slot ph">PHOTO: Pantheon dome, inside (Wikimedia)</div>
+          <h3>Pantheon</h3>
+          <p class="ph">One or two sentences on the concrete dome that is still standing go here.</p>
+        </article>
+        <article class="stop stop--col" style="--i:3">
+          <div class="slot ph">PHOTO: Colosseum (Wikimedia)</div>
+          <h3>Colosseum: who paid, who died</h3>
+          <ul class="tolls ph">
+            <li><b data-sc-count="0 50,000" data-sc-count-at="0.56 0.82">0</b> seats, roughly</li>
+            <li><b data-sc-count="0 100" data-sc-count-at="0.6 0.84">0</b> days of opening games, 80 CE</li>
+            <li><b data-sc-count="0 9,000" data-sc-count-at="0.64 0.88">0</b> animals killed in those games</li>
+          </ul>
+          <p class="ph">One or two sentences on who paid for it and who did the dying go here.</p>
+        </article>
+        <div class="rail__note" style="--i:4">
+          <p>Great engineering. Ugly purpose.</p>
+          <p class="body ph">One sentence that ties the road walk together goes here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote" data-vote="5">
+    <div class="wrap vote__in">
+      <p class="vote__q" id="vq5">Your call on Architecture<small>Aqueducts, domes, and an arena built for killing: good, bad, or ugly?</small></p>
+      <div class="vote__btns" role="group" aria-labelledby="vq5"></div>
+      <p class="vote__tally" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+
+<!-- =============================================== 6 · SYNTHESIS (flow) -->
+<div class="chapter" id="verdict-board" data-label="Verdict">
+  <section class="sec synth" data-sc-act="flow" data-sc-drift="#0d0c0b">
+    <div class="wrap">
+      <div class="synth__head">
+        <p class="eyebrow">The verdict</p>
+        <h2 class="d2">Good, bad, or ugly: the whole board</h2>
+        <p class="lede">Your votes sit next to Lucas's. Change any of them by going back up.</p>
+      </div>
+
+      <div class="board" id="board" data-sc-in data-sc-stagger="90">
+        <div class="board__row board__row--head"><span>Topic</span><span>Good</span><span>Bad</span><span>Ugly</span><span>Lucas said</span><span>You said</span></div>
+        <div class="board__row" data-row="1"><span class="board__topic">Institutions</span><span class="board__g ph">Short good point</span><span class="board__b ph">Short bad point</span><span class="board__u ph">Short ugly point</span><span class="vchip" data-who="lucas"></span><span class="vchip" data-who="you"></span></div>
+        <div class="board__row" data-row="2"><span class="board__topic">Philosophy</span><span class="board__g ph">Short good point</span><span class="board__b ph">Short bad point</span><span class="board__u ph">Short ugly point</span><span class="vchip" data-who="lucas"></span><span class="vchip" data-who="you"></span></div>
+        <div class="board__row" data-row="3"><span class="board__topic">Literature</span><span class="board__g ph">Short good point</span><span class="board__b ph">Short bad point</span><span class="board__u ph">Short ugly point</span><span class="vchip" data-who="lucas"></span><span class="vchip" data-who="you"></span></div>
+        <div class="board__row" data-row="4"><span class="board__topic">Art</span><span class="board__g ph">Short good point</span><span class="board__b ph">Short bad point</span><span class="board__u ph">Short ugly point</span><span class="vchip" data-who="lucas"></span><span class="vchip" data-who="you"></span></div>
+        <div class="board__row" data-row="5"><span class="board__topic">Architecture</span><span class="board__g ph">Short good point</span><span class="board__b ph">Short bad point</span><span class="board__u ph">Short ugly point</span><span class="vchip" data-who="lucas"></span><span class="vchip" data-who="you"></span></div>
+      </div>
+      <div class="board__sum">
+        <p id="boardSum">You have not voted yet.</p>
+        <button type="button" class="linkbtn" id="clearVotes">Clear my votes</button>
+      </div>
+
+      <div class="synth__end">
+        <div class="concl ph">
+          <h3 class="d3">So was it worth it?</h3>
+          <p>Lucas's conclusion goes here, in his own words, four or five sentences.</p>
+        </div>
+        <div class="still ph">
+          <h3 class="d3">What I would still want to know</h3>
+          <p class="body">One honest question Lucas still has after all this research goes here.</p>
+        </div>
+      </div>
+
+      <div class="sources">
+        <h3 class="d3">Sources</h3>
+        <ol class="ph">
+          <li>Source title. Stanford Encyclopedia of Philosophy. Link.</li>
+          <li>Source title. Stanford Encyclopedia of Philosophy. Link.</li>
+          <li>Source title. Oxford. Link.</li>
+          <li>Source title. Oxford. Link.</li>
+          <li>Source title. The Met Museum. Link.</li>
+          <li>Source title. The Met Museum. Link.</li>
+          <li>Source title. Khan Academy. Link.</li>
+          <li>Source title. Khan Academy. Link.</li>
+          <li>Source title. Website. Link.</li>
+        </ol>
+        <p class="hint ph">Photos: Wikimedia Commons, public domain. One credit per photo goes here.</p>
+      </div>
+
+      <footer class="foot">
+        <span class="ph">Made by Lucas for World History, December 2026.</span>
+        <a href="#start" id="backTop">Back to the top</a>
+      </footer>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script src="template.js"></script>
+</body>
+</html>
