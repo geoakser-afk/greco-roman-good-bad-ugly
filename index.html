@@ -1182,6 +1182,10 @@ dialog.pop::backdrop { background: rgba(8, 6, 4, 0.66); }
 /* reading column sits centered so wide screens stay balanced */
 .wrap.prose { width: min(100% - 2 * var(--sc-gutter), 44rem); }
 
+/* Title page byline + unit line (Lucas, 2026-12-11) */
+.hero__period { margin: -6px 0 18px; font: 500 13px/1.4 var(--sc-font-text); letter-spacing: .14em; text-transform: uppercase; color: var(--sc-ink-soft); }
+.hero__unit { margin: 10px 0 0; font: 500 15px/1.4 var(--sc-font-text); letter-spacing: .12em; text-transform: uppercase; color: var(--sc-accent); }
+
 </style>
 </head>
 <body>
@@ -1203,8 +1207,10 @@ dialog.pop::backdrop { background: rgba(8, 6, 4, 0.66); }
       <div class="hero__scrim" aria-hidden="true"></div>
       <div class="hero__grid">
         <div class="hero__copy">
-          <p class="eyebrow ph">World History project by Lucas</p>
+          <p class="eyebrow">Lucas Bedig and Beau Mora</p>
+          <p class="hero__period">Period 3/4 Stars</p>
           <h1 class="hero__title" id="heroTitle">The Good, the Bad, and the Ugly of Greco-Roman Civilization</h1>
+          <p class="hero__unit">Unit 2 IRP</p>
           <p class="thesis-lab" data-sc-cue="0.12 1 0.22 0">Thesis</p>
           <p class="hero__thesis" data-sc-cue="0.12 1 0.22 0" data-sc-kinetic="lines">Greco-Roman civilization made lasting contributions to modern society through its political institutions, philosophical ideas, literature, and artistic achievements. However, these accomplishments were limited by political elitism, social inequality, and the use and glorification of violence to maintain power and expand territory.</p>
         </div>
